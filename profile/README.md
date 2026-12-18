@@ -49,9 +49,9 @@ Use Asin from your own language with a typed client:
 - [**Amazon Price Tracker API**](https://github.com/asindotdev/amazon-price-tracker-api) — A watchlist of Amazon products, checked on schedule
 - [**Amazon Search API**](https://github.com/asindotdev/amazon-search-api) — Find the ASIN of any Amazon product by keyword
 
-### Official SDKs and tools
+### Tools
 
-[Python](https://github.com/asindotdev/asin-python) · [Node.js & TypeScript](https://github.com/asindotdev/asin-node) · [Go](https://github.com/asindotdev/asin-go) · [PHP](https://github.com/asindotdev/asin-php) · [Ruby](https://github.com/asindotdev/asin-ruby) · [Java](https://github.com/asindotdev/asin-java) · [.NET](https://github.com/asindotdev/asin-dotnet) · [CLI](https://github.com/asindotdev/asin-cli) · [MCP server](https://github.com/asindotdev/asin-mcp)
+[MCP server](https://www.asin.dev/api/mcp) · [Claude plugin](https://github.com/asindotdev/asin-plugin) · [API docs](https://www.asin.dev/docs) · [OpenAPI](https://www.asin.dev/openapi.json)
 
 ---
 
