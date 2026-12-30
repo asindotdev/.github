@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.asin.dev"><img src="https://raw.githubusercontent.com/asindotdev/.github/main/profile/banner.png" alt="Asin – Amazon Price Tracker API prices, history and alerts" width="100%"></a>
+  <a href="https://www.asin.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=org-profile"><img src="https://raw.githubusercontent.com/asindotdev/.github/main/profile/banner.png" alt="Asin – Amazon Price Tracker API prices, history and alerts" width="100%"></a>
 </p>
 
 <p align="center">
 
-[![Website](https://img.shields.io/badge/Website-asin.dev-111827)](https://www.asin.dev) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.asin.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.asin.dev/docs)
+[![Website](https://img.shields.io/badge/Website-asin.dev-111827)](https://www.asin.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
 
 </p>
 
@@ -51,8 +51,8 @@ Use Asin from your own language with a typed client:
 
 ### Tools
 
-[MCP server](https://www.asin.dev/api/mcp) · [Claude plugin](https://github.com/asindotdev/asin-plugin) · [API docs](https://www.asin.dev/docs) · [OpenAPI](https://www.asin.dev/openapi.json)
+[MCP server](https://www.asin.dev/api/mcp) · [Claude plugin](https://github.com/asindotdev/asin-plugin) · [API docs](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · [OpenAPI](https://www.asin.dev/openapi.json)
 
 ---
 
-📚 [API reference](https://www.asin.dev/docs) · 🔑 [Get your API key](https://www.asin.dev/signup) · 🌐 [www.asin.dev](https://www.asin.dev)
+📚 [API reference](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🔑 [Get your API key](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🌐 [www.asin.dev](https://www.asin.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
